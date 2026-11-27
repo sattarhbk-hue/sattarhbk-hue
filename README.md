@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abdul Sattar! 👋
 
-<!--
-**sattarhbk-hue/sattarhbk-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Full Stack Developer** based in Hyderabad, Pakistan. I specialize in building robust, secure, and scalable web applications using modern PHP and JavaScript frameworks.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+*   **Backend:** Laravel, PHP, Node.js
+*   **Frontend:** Vue.js, jQuery, HTML5, CSS3, Tailwind CSS
+*   **Databases:** Oracle DB, MySQL
+*   **Tools:** Git, GitHub, VS Code, Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 What I Do
+*   Develop RESTful APIs using Laravel.
+*   Build dynamic and reactive Single Page Applications (SPAs) with Vue.js.
+*   Design and manage complex enterprise databases with Oracle.
+*   Create seamless user experiences with jQuery and modern JS.
+
+### 📫 How to reach me
+*   **Email:** sattarhbk@gmail.com
+*   **Location:** Hyderabad, Sindh, Pakistan
